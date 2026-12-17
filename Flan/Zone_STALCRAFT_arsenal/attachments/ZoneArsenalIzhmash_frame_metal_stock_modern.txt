@@ -1,0 +1,9 @@
+Name Izhmash frame metal stock modern
+ShortName ZoneArsenalIzhmash_frame_metal_stock_modern
+Icon ZoneArsenalIzhmash_frame_metal_stock_modern
+AttachmentType stock
+Model ZoneArsenal.Izhmash_frame_metal_stock_modern
+Texture ZoneVityaz
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

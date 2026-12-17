@@ -1,0 +1,10 @@
+Name Mag6L18
+ShortName ZoneArsenalMag6L18
+Icon ZoneArsenalMag6L18
+Texture ZoneArsenalMag6L18
+Model ZoneArsenal.Mag6L18
+AttachmentType accessory
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

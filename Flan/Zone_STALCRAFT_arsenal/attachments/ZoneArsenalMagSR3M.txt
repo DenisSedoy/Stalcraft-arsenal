@@ -1,0 +1,10 @@
+Name MagSR3M
+ShortName ZoneArsenalMagSR3M
+Icon ZoneArsenalMagSR3M
+Texture ZoneArsenalMagSR3M
+Model ZoneArsenal.MagSR3M
+AttachmentType accessory
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

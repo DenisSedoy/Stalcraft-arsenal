@@ -1,0 +1,10 @@
+Name Warsaw Wooden Grip-Stock
+ShortName ZoneVityazWarsaw
+Icon ZoneVityazWarsaw
+AttachmentType grip
+Model ZoneVityaz.ZoneVityazWarsaw
+Texture ZoneVityazWarsaw
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

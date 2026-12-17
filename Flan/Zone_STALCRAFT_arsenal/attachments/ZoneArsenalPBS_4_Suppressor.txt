@@ -1,0 +1,9 @@
+Name PBS 4 Suppressor
+ShortName ZoneArsenalPBS_4_Suppressor
+Icon ZoneArsenalPBS_4_Suppressor
+AttachmentType barrel
+Model ZoneArsenal.PBS_4_Suppressor
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

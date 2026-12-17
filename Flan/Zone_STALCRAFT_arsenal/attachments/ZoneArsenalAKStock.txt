@@ -1,0 +1,10 @@
+Name AK Wooden Stock
+ShortName ZoneArsenalAKStock
+Icon ZoneArsenalAKStock
+AttachmentType stock
+Model ZoneArsenal.AKStock
+Texture ZoneArsenalAK74
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

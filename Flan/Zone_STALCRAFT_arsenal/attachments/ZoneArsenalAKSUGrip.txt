@@ -1,0 +1,10 @@
+Name AKSUGrip
+ShortName ZoneArsenalAKSUGrip
+Icon ZoneArsenalAKSUGrip
+Texture ZoneArsenalAKSUGrip
+Model ZoneArsenal.AKSUGrip
+AttachmentType grip
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

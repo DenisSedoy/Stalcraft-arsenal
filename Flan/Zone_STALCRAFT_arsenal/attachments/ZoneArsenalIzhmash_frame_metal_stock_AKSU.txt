@@ -1,0 +1,9 @@
+Name Izhmash frame metal stock AKSU
+ShortName ZoneArsenalIzhmash_frame_metal_stock_AKSU
+Icon ZoneArsenalIzhmash_frame_metal_stock_AKSU
+AttachmentType stock
+Model ZoneArsenal.Izhmash_frame_metal_stock_AKSU
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

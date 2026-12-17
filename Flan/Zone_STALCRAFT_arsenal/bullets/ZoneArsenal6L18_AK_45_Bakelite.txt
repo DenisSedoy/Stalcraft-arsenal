@@ -1,0 +1,7 @@
+Name 6L18 AK 45 Bakelite
+ShortName ZoneArsenal6L18_AK_45_Bakelite
+Icon ZoneArsenal6L18_AK_45_Bakelite
+RoundsPerItem 45
+MaxStackSize 4
+DamageVsLiving 1
+DamageVsDriveable 1

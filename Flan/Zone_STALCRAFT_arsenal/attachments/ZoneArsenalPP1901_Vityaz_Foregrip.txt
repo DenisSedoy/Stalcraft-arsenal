@@ -1,0 +1,9 @@
+Name PP-19-01 Vityaz Foregrip
+ShortName ZoneArsenalPP1901_Vityaz_Foregrip
+Icon ZoneArsenalPP1901_Vityaz_Foregrip
+AttachmentType grip
+Model ZoneArsenal.PP1901_Vityaz_Foregrip
+Texture ZoneVityaz
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

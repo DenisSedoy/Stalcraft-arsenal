@@ -1,0 +1,9 @@
+Name Vityaz Handgrip Base
+ShortName ZoneArsenalVityaz_Handgrip_Base
+Icon ZoneArsenalVityaz_Handgrip_Base
+AttachmentType grip
+Model ZoneArsenal.Vityaz_Handgrip_Base
+Texture ZoneVityaz
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

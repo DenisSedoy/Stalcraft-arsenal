@@ -1,0 +1,9 @@
+Name VAL bakelite handgrip base
+ShortName ZoneArsenalVAL_bakelite_handgrip_base
+Icon ZoneArsenalVAL_bakelite_handgrip_base
+AttachmentType grip
+Model ZoneArsenal.VAL_bakelite_handgrip_base
+Texture ZoneVAL
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

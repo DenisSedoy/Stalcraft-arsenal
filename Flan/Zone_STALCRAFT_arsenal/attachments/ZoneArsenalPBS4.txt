@@ -1,0 +1,11 @@
+Name PBS4
+ShortName ZoneArsenalPBS4
+Icon ZoneArsenalPBS4
+Texture ZoneArsenalPBS4
+Model ZoneArsenal.PBS4
+AttachmentType barrel
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None
+Silencer true

@@ -1,0 +1,16 @@
+Name PBS Suppressor
+ShortName ZoneVityazSuppressor
+Icon ZoneVityazSuppressor
+AttachmentType barrel
+Silencer true
+MeleeDamageMultiplier 1.0
+DamageMultiplier 0.9
+SpreadMultiplier 0.8
+RecoilMultiplier 0.8
+BulletSpeedMultiplier 0.9
+ReloadTimeMultiplier 1.0
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+Model ZoneVityaz.VityazSuppressor
+Texture ZoneVityazSuppressor
+ModelScale 30

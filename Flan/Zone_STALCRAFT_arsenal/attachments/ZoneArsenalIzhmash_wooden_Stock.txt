@@ -1,0 +1,9 @@
+Name Izhmash wooden Stock
+ShortName ZoneArsenalIzhmash_wooden_Stock
+Icon ZoneArsenalIzhmash_wooden_Stock
+AttachmentType stock
+Model ZoneArsenal.Izhmash_wooden_Stock
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

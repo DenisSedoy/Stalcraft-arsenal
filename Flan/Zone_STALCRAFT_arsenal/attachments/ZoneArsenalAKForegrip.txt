@@ -1,0 +1,10 @@
+Name AK Wooden Foregrip
+ShortName ZoneArsenalAKForegrip
+Icon ZoneArsenalAKForegrip
+AttachmentType gadget
+Model ZoneArsenal.AKForegrip
+Texture ZoneArsenalAK74
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

@@ -1,0 +1,26 @@
+Name AS VAL
+ShortName ZoneArsenalASVAL
+Icon ZoneArsenalASVAL
+Model ZoneArsenal.ASVAL
+Texture ZoneVAL
+ModelScale 30
+Colour 255 255 255
+Damage 5
+ReloadTime 45
+Recoil 2
+Accuracy 5
+ShootDelay 4
+BulletSpeed 70
+Mode FullAuto
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+AllowAllAttachments false
+AllowAttachments ZoneArsenalTOZ_6P29M_VAL_VSS ZoneArsenalIzhmash_frame_metal_stock_VAL ZoneVityazPSO ZoneVityazTulip
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+AllowBarrelAttachments false
+NumGenericAttachmentSlots 0
+Ammo ZoneArsenal6L25_VAL_20
+Ammo ZoneArsenalRG083_SR3M_30

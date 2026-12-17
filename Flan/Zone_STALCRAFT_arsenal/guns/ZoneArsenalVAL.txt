@@ -1,0 +1,37 @@
+Name AS VAL
+ShortName ZoneArsenalVAL
+Icon ZoneArsenalVAL
+Ammo 9x39Ammo
+Ammo 9x39BBAmmo
+Colour 255 255 255
+ReloadTime 50
+Recoil 1
+Damage 7
+Accuracy 2
+ShootDelay 2
+ShootSound VALShoot
+ReloadSound VALReload
+Mode FullAuto
+BulletSpeed 100
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+Deployable False
+Model ZoneArsenal.VAL
+Texture ZoneArsenalVAL
+ModelScale 30
+AllowAllAttachments false
+AllowAttachments ZoneVityazPSO ZoneVityazTulip ZoneArsenalVALDustcover ZoneArsenalVALGrip ZoneArsenalVALStock ZoneArsenalVALTOZ ZoneArsenalMag6L25 ZoneArsenalMagSR3M
+AllowBarrelAttachments false
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+NumGenericAttachmentSlots 0
+LoadIntoGun 20
+
+AllowGadgetAttachments true
+
+Ammo 9x39RAmmo
+AllowSlideAttachments true
+
+AllowAccessoryAttachments true

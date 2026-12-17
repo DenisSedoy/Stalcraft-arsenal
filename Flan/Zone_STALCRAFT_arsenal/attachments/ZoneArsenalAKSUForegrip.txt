@@ -1,0 +1,10 @@
+Name AKSUForegrip
+ShortName ZoneArsenalAKSUForegrip
+Icon ZoneArsenalAKSUForegrip
+Texture ZoneArsenalAKSUForegrip
+Model ZoneArsenal.AKSUForegrip
+AttachmentType gadget
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

@@ -1,0 +1,9 @@
+Name AKS 74U BASE MBC
+ShortName ZoneArsenalAKS_74U_BASE_MBC
+Icon ZoneArsenalAKS_74U_BASE_MBC
+AttachmentType barrel
+Model ZoneArsenal.AKS_74U_BASE_MBC
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

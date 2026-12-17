@@ -1,0 +1,34 @@
+Name AKS-74U
+ShortName ZoneArsenalAKSU
+Icon ZoneArsenalAKSU
+Ammo 5,45x39Ammo
+Ammo 5,45x39BBAmmo
+Colour 255 255 255
+ReloadTime 50
+Recoil 1
+Damage 7
+Accuracy 2
+ShootDelay 2
+ShootSound AK74UShoot
+ReloadSound AK74UReload
+Mode FullAuto
+BulletSpeed 100
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+Deployable False
+Model ZoneArsenal.AKSU
+Texture ZoneArsenalAKSU
+ModelScale 30
+AllowAllAttachments false
+AllowAttachments ZoneVityazPSO ZoneVityazTulip ZoneVityazWarsaw ZoneArsenalAKStock ZoneArsenalAKSUBarrel ZoneArsenalAKSUForegrip ZoneArsenalAKSUGrip ZoneArsenalAKSUStock ZoneArsenalPBS4 ZoneArsenalMag6L18 ZoneArsenalMag6L20
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+NumGenericAttachmentSlots 0
+LoadIntoGun 30
+
+AllowGadgetAttachments true
+
+AllowAccessoryAttachments true

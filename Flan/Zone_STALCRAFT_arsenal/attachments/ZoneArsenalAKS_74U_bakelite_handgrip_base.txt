@@ -1,0 +1,9 @@
+Name AKS 74U bakelite handgrip base
+ShortName ZoneArsenalAKS_74U_bakelite_handgrip_base
+Icon ZoneArsenalAKS_74U_bakelite_handgrip_base
+AttachmentType grip
+Model ZoneArsenal.AKS_74U_bakelite_handgrip_base
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

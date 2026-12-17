@@ -1,0 +1,10 @@
+Name VALTOZ
+ShortName ZoneArsenalVALTOZ
+Icon ZoneArsenalVALTOZ
+Texture ZoneArsenalVALTOZ
+Model ZoneArsenal.VALTOZ
+AttachmentType gadget
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None

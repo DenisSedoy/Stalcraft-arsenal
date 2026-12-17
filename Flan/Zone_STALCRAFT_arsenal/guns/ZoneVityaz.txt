@@ -1,0 +1,31 @@
+Name PP-19-01 Vityaz
+ShortName ZoneVityaz
+Icon ZoneVityaz
+Ammo 9x19Ammo
+Ammo 9x19BBAmmo
+Colour 255 255 255
+ReloadTime 50
+Recoil 1
+Damage 6
+Accuracy 3
+ShootDelay 2
+ShootSound MP5Shoot
+ReloadSound MP5Reload
+Mode FullAuto
+BulletSpeed 70
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+Deployable False
+Model ZoneVityaz.Vityaz
+Texture ZoneVityaz
+ModelScale 30
+AllowAllAttachments false
+AllowAttachments ZoneVityazSuppressor ZoneVityazPSO ZoneVityazTulip ZoneVityazWarsaw
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments false
+AllowGripAttachments true
+NumGenericAttachmentSlots 0
+LoadIntoGun 30
+Ammo ZoneArsenal9x19_Vityaz_mag_base_30

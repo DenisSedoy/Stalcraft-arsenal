@@ -1,0 +1,26 @@
+Name AKS-74U
+ShortName ZoneArsenalAKS74U
+Icon ZoneArsenalAKS74U
+Model ZoneArsenal.AKS74U
+Texture ZoneNeutral
+ModelScale 30
+Colour 255 255 255
+Damage 5
+ReloadTime 45
+Recoil 2
+Accuracy 5
+ShootDelay 4
+BulletSpeed 70
+Mode FullAuto
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+AllowAllAttachments false
+AllowAttachments ZoneArsenalPBS_4_Suppressor ZoneArsenalAKS_74U_BASE_MBC ZoneArsenalAKS_74U_bakelite_handgrip_base ZoneArsenalIzhmash_frame_metal_stock_AKSU ZoneVityazPSO ZoneVityazTulip
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+AllowBarrelAttachments true
+NumGenericAttachmentSlots 0
+Ammo ZoneArsenal6L20_AK_30_Bakelite
+Ammo ZoneArsenal6L18_AK_45_Bakelite

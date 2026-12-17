@@ -1,0 +1,10 @@
+Name VALGrip
+ShortName ZoneArsenalVALGrip
+Icon ZoneArsenalVALGrip
+Texture ZoneArsenalVALGrip
+Model ZoneArsenal.VALGrip
+AttachmentType grip
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
+ZoomOverlay None
