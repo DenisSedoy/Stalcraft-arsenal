@@ -1,0 +1,9 @@
+Name VAL Stammed Dustcover Base
+ShortName ZoneArsenalVAL_Stammed_Dustcover_Base
+Icon ZoneArsenalVAL_Stammed_Dustcover_Base
+AttachmentType generic
+Model ZoneArsenal.VAL_Stammed_Dustcover_Base
+Texture ZoneVAL
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

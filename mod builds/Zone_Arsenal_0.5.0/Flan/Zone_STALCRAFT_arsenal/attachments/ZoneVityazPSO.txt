@@ -1,0 +1,10 @@
+Name PSO-1 4x
+ShortName ZoneVityazPSO
+Icon ZoneVityazPSO
+AttachmentType sights
+Model ZoneVityaz.ZoneVityazPSO
+Texture ZoneVityazPSO
+ModelScale 30
+ZoomLevel 4.0
+FOVZoomLevel 1.0
+ZoomOverlay None

@@ -1,0 +1,9 @@
+Name AK 74 Stammed Dustcover Base
+ShortName ZoneArsenalAK_74_Stammed_Dustcover_Base
+Icon ZoneArsenalAK_74_Stammed_Dustcover_Base
+AttachmentType generic
+Model ZoneArsenal.AK_74_Stammed_Dustcover_Base
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

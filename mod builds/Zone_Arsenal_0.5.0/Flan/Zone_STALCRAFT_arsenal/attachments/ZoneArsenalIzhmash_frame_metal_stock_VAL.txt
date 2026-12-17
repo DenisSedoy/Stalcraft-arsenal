@@ -1,0 +1,9 @@
+Name Izhmash frame metal stock VAL
+ShortName ZoneArsenalIzhmash_frame_metal_stock_VAL
+Icon ZoneArsenalIzhmash_frame_metal_stock_VAL
+AttachmentType stock
+Model ZoneArsenal.Izhmash_frame_metal_stock_VAL
+Texture ZoneVAL
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

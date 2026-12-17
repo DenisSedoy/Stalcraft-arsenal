@@ -1,0 +1,9 @@
+Name AK 74 BASE MBC
+ShortName ZoneArsenalAK_74_BASE_MBC
+Icon ZoneArsenalAK_74_BASE_MBC
+AttachmentType barrel
+Model ZoneArsenal.AK_74_BASE_MBC
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

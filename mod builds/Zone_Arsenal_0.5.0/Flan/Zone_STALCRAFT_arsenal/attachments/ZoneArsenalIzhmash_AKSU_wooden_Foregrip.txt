@@ -1,0 +1,9 @@
+Name Izhmash AKSU wooden Foregrip
+ShortName ZoneArsenalIzhmash_AKSU_wooden_Foregrip
+Icon ZoneArsenalIzhmash_AKSU_wooden_Foregrip
+AttachmentType grip
+Model ZoneArsenal.Izhmash_AKSU_wooden_Foregrip
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

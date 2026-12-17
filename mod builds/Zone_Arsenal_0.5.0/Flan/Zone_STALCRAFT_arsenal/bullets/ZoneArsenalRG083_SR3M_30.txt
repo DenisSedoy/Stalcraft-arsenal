@@ -1,0 +1,7 @@
+Name RG083 SR3M 30
+ShortName ZoneArsenalRG083_SR3M_30
+Icon ZoneArsenalRG083_SR3M_30
+RoundsPerItem 30
+MaxStackSize 4
+DamageVsLiving 1
+DamageVsDriveable 1

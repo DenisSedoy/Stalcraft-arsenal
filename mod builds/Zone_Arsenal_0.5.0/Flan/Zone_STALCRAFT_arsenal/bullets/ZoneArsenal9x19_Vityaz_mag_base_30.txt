@@ -1,0 +1,7 @@
+Name 9x19 Vityaz mag base 30
+ShortName ZoneArsenal9x19_Vityaz_mag_base_30
+Icon ZoneArsenal9x19_Vityaz_mag_base_30
+RoundsPerItem 30
+MaxStackSize 4
+DamageVsLiving 1
+DamageVsDriveable 1

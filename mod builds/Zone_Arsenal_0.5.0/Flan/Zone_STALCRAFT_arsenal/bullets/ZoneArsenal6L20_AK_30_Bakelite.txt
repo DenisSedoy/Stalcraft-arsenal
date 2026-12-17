@@ -1,0 +1,7 @@
+Name 6L20 AK 30 Bakelite
+ShortName ZoneArsenal6L20_AK_30_Bakelite
+Icon ZoneArsenal6L20_AK_30_Bakelite
+RoundsPerItem 30
+MaxStackSize 4
+DamageVsLiving 1
+DamageVsDriveable 1

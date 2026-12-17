@@ -1,0 +1,10 @@
+Name 1P29 Tulip 4x
+ShortName ZoneVityazTulip
+Icon ZoneVityazTulip
+AttachmentType sights
+Model ZoneVityaz.ZoneVityazTulip
+Texture ZoneVityazTulip
+ModelScale 30
+ZoomLevel 4.0
+FOVZoomLevel 1.0
+ZoomOverlay None

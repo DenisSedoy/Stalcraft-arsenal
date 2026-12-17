@@ -1,0 +1,9 @@
+Name PP-19-01 Vityaz Dustcover
+ShortName ZoneArsenalPP1901_Vityaz_Dustcover
+Icon ZoneArsenalPP1901_Vityaz_Dustcover
+AttachmentType generic
+Model ZoneArsenal.PP1901_Vityaz_Dustcover
+Texture ZoneVityaz
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

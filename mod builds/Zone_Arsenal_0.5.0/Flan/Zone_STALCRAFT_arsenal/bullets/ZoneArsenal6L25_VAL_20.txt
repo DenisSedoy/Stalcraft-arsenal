@@ -1,0 +1,7 @@
+Name 6L25 VAL 20
+ShortName ZoneArsenal6L25_VAL_20
+Icon ZoneArsenal6L25_VAL_20
+RoundsPerItem 20
+MaxStackSize 4
+DamageVsLiving 1
+DamageVsDriveable 1

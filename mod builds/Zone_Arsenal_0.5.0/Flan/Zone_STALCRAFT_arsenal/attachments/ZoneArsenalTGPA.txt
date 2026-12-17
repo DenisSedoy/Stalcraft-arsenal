@@ -1,0 +1,9 @@
+Name TGPA suppressor
+ShortName ZoneArsenalTGPA
+Icon ZoneArsenalTGPA
+AttachmentType barrel
+Model ZoneArsenal.TGPA
+Texture ZoneNeutral
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0

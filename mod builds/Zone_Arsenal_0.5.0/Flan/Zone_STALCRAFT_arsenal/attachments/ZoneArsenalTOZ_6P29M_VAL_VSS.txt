@@ -1,0 +1,9 @@
+Name TOZ 6П29М VAL VSS
+ShortName ZoneArsenalTOZ_6P29M_VAL_VSS
+Icon ZoneArsenalTOZ_6P29M_VAL_VSS
+AttachmentType grip
+Model ZoneArsenal.TOZ_6P29M_VAL_VSS
+Texture ZoneTOZ6P29M
+ModelScale 30
+ZoomLevel 1.0
+FOVZoomLevel 1.0
