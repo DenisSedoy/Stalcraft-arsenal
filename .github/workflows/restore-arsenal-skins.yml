@@ -1,0 +1,30 @@
+name: Restore verified Arsenal 0.5.0 skins
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/restore-arsenal-skins.yml'
+      - 'tools/restore_arsenal_skins.py'
+permissions:
+  contents: write
+concurrency:
+  group: restore-arsenal-skins
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Extract and verify exact original PNGs
+        run: python3 tools/restore_arsenal_skins.py
+      - name: Commit verified files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "Flan/Zone_STALCRAFT_arsenal/assets/flansmod/skins" "mod builds/Zone_Arsenal_0.5.0/Flan/Zone_STALCRAFT_arsenal/assets/flansmod/skins" "mod builds/Zone_Arsenal_0.5.0/README-INCOMPLETE.txt"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Restore nine original Arsenal skins from existing JAR"
+          git push origin HEAD:main
